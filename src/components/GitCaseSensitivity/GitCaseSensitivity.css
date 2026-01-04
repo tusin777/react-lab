@@ -1,0 +1,49 @@
+.git-case-card {
+  background-color: #fff9e6; /* Мягкий желтый фон для привлечения внимания */
+  border-left: 5px solid #ffcc00; /* Жирная полоса сбоку (стиль Warning) */
+  padding: 20px;
+  border-radius: 4px;
+  margin: 20px 0;
+  color: #856404;
+}
+
+.git-case-card h2 {
+  margin-top: 0;
+  color: #533f03;
+}
+
+.git-instructions {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 15px 0;
+  border: 1px solid #ffeeba;
+}
+
+.git-instructions h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.git-instructions ol {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.git-instructions li {
+  margin-bottom: 8px;
+}
+
+.git-instructions code {
+  background-color: #f8f9fa;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: #d63384;
+}
+
+.git-warning {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #721c24;
+}

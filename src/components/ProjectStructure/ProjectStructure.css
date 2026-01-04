@@ -1,0 +1,22 @@
+.project-structure {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-top: 20px;
+}
+
+.structure-map {
+  background-color: #282c34;
+  color: #abb2bf;
+  padding: 15px;
+  border-radius: 6px;
+  font-family: "Courier New", Courier, monospace;
+  margin: 15px 0;
+  overflow-x: auto;
+}
+
+.structure-map pre {
+  margin: 0;
+  line-height: 1.4;
+}
