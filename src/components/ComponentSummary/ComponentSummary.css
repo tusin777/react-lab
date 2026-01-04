@@ -1,0 +1,24 @@
+.component-summary {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.component-summary__list {
+  list-style-type: none; /* Убираем стандартные маркеры */
+  padding: 0;
+  margin-top: 10px;
+}
+
+.component-summary__list li {
+  padding: 10px 0;
+  border-bottom: 1px dashed #ccc; /* Разделитель между пунктами */
+  color: #333;
+}
+
+.component-summary__list li:last-child {
+  border-bottom: none; /* У последнего пункта убираем линию */
+}

@@ -1,0 +1,18 @@
+.my-name-card {
+  display: inline-block; /* Чтобы карточка не растягивалась на всю ширину */
+  padding: 15px 25px;
+  margin: 10px 0;
+  background-color: #20232a; /* Темный фон в стиле React */
+  color: #61dafb; /* Фирменный голубой цвет текста */
+  border-radius: 50px; /* Скругленные края (стиль кнопки или тега) */
+  font-family: sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border: 2px solid #61dafb;
+}
+
+.my-name-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
